@@ -1,0 +1,34 @@
+# Using the Fabrica-IO App
+
+The Fabirca-IO App is designed to help configure your Fabirca-IO project in an easy and convenient way.
+> [!WARNING]
+> This app is currently in very early development. It is unoptimized, unrefined, and subject to frequent and potentially breaking changes. There is no input validation, so this app should be used with caution.
+
+## Setup
+1. Clone or download the [ESP32Hub](https://github.com/FabricaIO/FabricaIO-esp32hub) repository. Make note of this project folder you saved the repository into.
+2. Refer to the app [Readme](https://github.com/FabricaIO/FabricaIO-App/blob/main/README.md) for instructions on installing the app.
+3. Launch the app and select the project folder from above.
+
+## Usage
+When first started, the app will show you blank project canvas with a menu at the top. The functions are, from left to right:
+1. `Hamburger Menu` (three horizontal lines): Click this to show or hide the drawer containing devices that can be added to your project.
+2. `Project`: This menu is used to configure the settings for your project (see [below](#project-menu)).
+3. `Current project folder`: This shows the directory of your currently selected project, or blank if none has been selected yet.
+4. `Build Project`: This will write the configuration to the selected project folder.
+
+### Project Menu
+This menu contains a number of options to configure your project. They are as follows:
+1. `Open Project Directory`: Let's you select the project directory. This should be the root folder of the ESP32Hub repository downloaded as described [above](#Setup).
+2. `Save Project`: Saves the project to a file named `fabricaio.json` inside the project directory.
+3. `Load Project`: Loads a project from a file names `fabricaio.json` inside the project directory, if any.
+4. `Board`: Shows the currently selected board and lets a different or custom board be selected.
+5. `Partition Map`: Allows entering a partition map CSV for the ESP32 device. This can either be the name of [predefined partition map](https://github.com/espressif/arduino-esp32/tree/master/tools/partitions), or the relative path (from the project directory) to a custom partition map CSV.
+6. `Storage System`: Changes the storage system used. Either using the internal flash storage (default) or an SD or MMC card connected through SPI or SDIO.
+7. `Quit`: Closes the app
+
+### Adding a Device
+The device drawer (accessed from the hamburger menu in the upper left corner) allows you to import devices, and add devices to your project. A device can be imported from any GitHub repository with the appropriate `library.json` file. To import a device, click the button and paste the URL to the GitHub repo (e.g. https://github.com/FabricaIO/actor-GenericOutput).
+
+You can add devices to your project by clicking the appropriate button on a device in the drawer. This will add a copy of that device to your project canvas. If the device has any configurable parameters, there will be tabs at the top labeled `Parameters` which will allow to select, and configure, a set of parameters for the device. Please refer to the documentation in each device repository for details on their configurations.
+
+When you've configured your project with all the devices and settings, you can save and/or build your project. When your project is built, you can open the project in Visual Studio Code to compile and upload the project to your board. See the [toolchain setup](https://github.com/FabricaIO/FabricaIO-esp32hub/wiki/Initial-Setup#toolchain) for details on configuring Visual Studio Code. 
