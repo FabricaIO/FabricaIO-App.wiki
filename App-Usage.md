@@ -5,16 +5,20 @@ The Fabirca-IO App is designed to help configure your Fabirca-IO project in an e
 > This app is currently in very early development. It is unoptimized, unrefined, and subject to frequent and potentially breaking changes. There is no input validation, so this app should be used with caution.
 
 ## Setup
-1. Clone or download the [ESP32Hub](https://github.com/FabricaIO/FabricaIO-esp32hub) repository. Make note of this project folder you saved the repository into.
-2. Refer to the app [Readme](https://github.com/FabricaIO/FabricaIO-App/blob/main/README.md) for instructions on installing the app.
-3. Launch the app and select the project folder from above.
+1. Docker is required for this app, follow these instructions to install either the [Docker CLI](https://docs.docker.com/engine/install/) or, for Windows, [Docker Desktop](https://docs.docker.com/desktop/).
+2. Clone or download the [ESP32Hub](https://github.com/FabricaIO/FabricaIO-esp32hub) repository. Make note of this project folder you saved the repository into.
+3. Refer to the app [Readme](https://github.com/FabricaIO/FabricaIO-App/blob/main/README.md) for instructions on installing the app.
+4. Launch the app and select the project folder from above.
 
 ## Usage
 When first started, the app will show you blank project canvas with a menu at the top. The functions are, from left to right:
 1. `Hamburger Menu` (three horizontal lines): Click this to show or hide the drawer containing devices that can be added to your project.
 2. `Project`: This menu is used to configure the settings for your project (see [below](#project-menu)).
 3. `Current project folder`: This shows the directory of your currently selected project, or blank if none has been selected yet.
-4. `Build Project`: This will write the configuration to the selected project folder.
+4. `Build Project`: This will write the configuration to the selected project folder and compile the project.
+
+> [!NOTE]  
+> The first time you build a project after selecting a project folder, or after an update, it may take a while to download and install PlatformIO. Please be patient.
 
 ### Project Menu
 This menu contains a number of options to configure your project. They are as follows:
