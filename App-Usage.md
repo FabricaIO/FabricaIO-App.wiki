@@ -1,7 +1,7 @@
 # Using the Fabrica-IO App
 
 The Fabirca-IO App is designed to help configure your Fabirca-IO project in an easy and convenient way.
-> [!WARNING]
+> [!CAUTION]
 > This app is currently in very early development. It is unoptimized, unrefined, and subject to frequent and potentially breaking changes. There is no input validation, so this app should be used with caution.
 
 ## Setup
@@ -36,7 +36,7 @@ This menu contains a number of options to configure your project. They are as fo
 2. `Upload Firmware`: Attempts to compile and upload the firmware to the device at the chosen port
 
 > [!Warning]
-> Windows users will need to install and configure [usbipd](https://github.com/dorssel/usbipd-win), see [these instructions](https://blog.golioth.io/usb-docker-windows-macos/#getting-started-with-windows).
+> Windows users will need to install and configure [usbipd](https://github.com/dorssel/usbipd-win); see [these instructions](https://blog.golioth.io/usb-docker-windows-macos/#getting-started-with-windows). Then use the `Enter Port` option to set the correct port.
 
 ### Adding a Device
 The device drawer (accessed from the hamburger menu in the upper left corner) allows you to import devices, and add devices to your project. A device can be imported from any GitHub repository with the appropriate `library.json` file. To import a device, click the button and paste the URL to the GitHub repo (e.g. https://github.com/FabricaIO/actor-GenericOutput).
