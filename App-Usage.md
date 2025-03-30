@@ -14,8 +14,9 @@ The Fabirca-IO App is designed to help configure your Fabirca-IO project in an e
 When first started, the app will show you blank project canvas with a menu at the top. The functions are, from left to right:
 1. `Hamburger Menu` (three horizontal lines): Click this to show or hide the drawer containing devices that can be added to your project.
 2. `Project`: This menu is used to configure the settings for your project (see [below](#project-menu)).
-3. `Current project folder`: This shows the directory of your currently selected project, or blank if none has been selected yet.
-4. `Build Project`: This will write the configuration to the selected project folder and compile the project.
+3. `Flash Firmware`: This menu is used compile and upload (flash) the firmware to a device (see [below](#flash-firmware-menu))
+4. `Current project folder`: This shows the directory of your currently selected project, or blank if none has been selected yet.
+5. `Build Project`: This will write the configuration to the selected project folder and compile the project.
 
 > [!NOTE]  
 > The first time you build a project after selecting a project folder, or after an update, it may take a while to download and install PlatformIO. Please be patient.
@@ -29,6 +30,13 @@ This menu contains a number of options to configure your project. They are as fo
 5. `Partition Map`: Allows entering a partition map CSV for the ESP32 device. This can either be the name of [predefined partition map](https://github.com/espressif/arduino-esp32/tree/master/tools/partitions), or the relative path (from the project directory) to a custom partition map CSV.
 6. `Storage System`: Changes the storage system used. Either using the internal flash storage (default) or an SD or MMC card connected through SPI or SDIO.
 7. `Quit`: Closes the app
+
+### Flash Firmware Menu
+1. `Serial Port`: Allows the selection of a serial port to use for uploading (see the warning below for Windows users)
+2. `Upload Firmware`: Attempts to compile and upload the firmware to the device at the chosen port
+
+> [!Warning]
+> Windows users will need to install and configure [usbipd](https://github.com/dorssel/usbipd-win), see [these instructions](https://blog.golioth.io/usb-docker-windows-macos/#getting-started-with-windows).
 
 ### Adding a Device
 The device drawer (accessed from the hamburger menu in the upper left corner) allows you to import devices, and add devices to your project. A device can be imported from any GitHub repository with the appropriate `library.json` file. To import a device, click the button and paste the URL to the GitHub repo (e.g. https://github.com/FabricaIO/actor-GenericOutput).
