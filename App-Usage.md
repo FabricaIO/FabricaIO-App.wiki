@@ -33,10 +33,8 @@ This menu contains a number of options to configure your project. They are as fo
 
 ### Flash Firmware Menu
 1. `Serial Port`: Allows the selection of a serial port to use for uploading (see the warning below for Windows users)
-2. `Upload Firmware`: Attempts to compile and upload the firmware to the device at the chosen port
-
-> [!Warning]
-> Windows users will need to install and configure [usbipd](https://github.com/dorssel/usbipd-win); see [these instructions](https://blog.golioth.io/usb-docker-windows-macos/#getting-started-with-windows). Then use the `Enter Port` option to set the correct port.
+2. `Upload Firmware`: Attempts to upload the firmware to the device at the chosen port
+3. `Merge Firmware`: Merges the compiled firmware into a single file. Necessary for uploading from the app. Disable if you want to generate a `firmware.bin` file for OTA updates
 
 ### Adding a Device
 The device drawer (accessed from the hamburger menu in the upper left corner) allows you to import devices, and add devices to your project. A device can be imported from any GitHub repository with the appropriate `library.json` file. To import a device, click the button and paste the URL to the GitHub repo (e.g. https://github.com/FabricaIO/actor-GenericOutput).
