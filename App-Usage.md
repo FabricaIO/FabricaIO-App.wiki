@@ -35,10 +35,12 @@ This menu contains a number of options to configure your project. They are as fo
 1. `Serial Port`: Allows the selection of a serial port to use for uploading (see the warning below for Windows users)
 2. `Upload Firmware`: Attempts to upload the firmware to the device at the chosen port
 3. `Merge Firmware`: Merges the compiled firmware into a single file. Necessary for uploading from the app. Disable if you want to generate a `firmware.bin` file for OTA updates
+>[!TIP]
+> When flashing an ESP32-S3 device, it may fail to mount the LittleFS storage. To resolve this, specify a partition table like `default.csv` or `min_spiffs.csv` and build/flash again. Then you can remove the table and repeat the build/flash process which should solve the issue. A full list of predefined partition maps can be found [here](https://github.com/espressif/arduino-esp32/tree/master/tools/partitions). If the problem persists, try flashing from PlatformIO directly by setting up the [toolchain](https://github.com/FabricaIO/FabricaIO-esp32hub/wiki/Initial-Setup#toolchain) and opening your project folder in Visual Studio Code.
 
 ### Adding a Device
 The device drawer (accessed from the hamburger menu in the upper left corner) allows you to import devices, and add devices to your project. A device can be imported from any GitHub repository with the appropriate `library.json` file. To import a device, click the button and paste the URL to the GitHub repo (e.g. https://github.com/FabricaIO/actor-GenericOutput).
 
 You can add devices to your project by clicking the appropriate button on a device in the drawer. This will add a copy of that device to your project canvas. If the device has any configurable parameters, there will be tabs at the top labeled `Parameters` which will allow to select, and configure, a set of parameters for the device. Please refer to the documentation in each device repository for details on their configurations.
 
-When you've configured your project with all the devices and settings, you can save and/or build your project. When your project is built, you can open the project in Visual Studio Code to compile and upload the project to your board. See the [toolchain setup](https://github.com/FabricaIO/FabricaIO-esp32hub/wiki/Initial-Setup#toolchain) for details on configuring Visual Studio Code. 
+When you've configured your project with all the devices and settings, you can save and/or build your project. After saving, you can also share the `fabricaio.json` file from your project folder so others can replicate your project.
