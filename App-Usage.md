@@ -6,12 +6,12 @@ The Fabirca-IO App is designed to help configure your Fabirca-IO project in an e
 
 ## Setup
 1. Docker is required for this app, follow these instructions to install either the [Docker CLI](https://docs.docker.com/engine/install/) or, for Windows, [Docker Desktop](https://docs.docker.com/desktop/).
-2. Clone or download the [ESP32Hub](https://github.com/FabricaIO/FabricaIO-esp32hub) repository. Make note of this project folder you saved the repository into.
+2. Clone or download the [ESP32Hub](https://github.com/FabricaIO/FabricaIO-esp32hub) repository. Make note of the project folder you saved the repository into.
 3. Refer to the app [Readme](https://github.com/FabricaIO/FabricaIO-App/blob/main/README.md) for instructions on installing the app.
 4. Launch the app and select the project folder from above.
 
 ## Usage
-When first started, the app will show you blank project canvas with a menu at the top. The functions are, from left to right:
+When first started, the app will show you a blank project canvas with a menu at the top. The functions are, from left to right:
 1. `Hamburger Menu` (three horizontal lines): Click this to show or hide the drawer containing devices that can be added to your project.
 2. `Project`: This menu is used to configure the settings for your project (see [below](#project-menu)).
 3. `Flash Firmware`: This menu is used compile and upload (flash) the firmware to a device (see [below](#flash-firmware-menu))
@@ -19,27 +19,28 @@ When first started, the app will show you blank project canvas with a menu at th
 5. `Build Project`: This will write the configuration to the selected project folder and compile the project.
 
 > [!NOTE]  
-> The first time you build a project after selecting a project folder, or after an update, it may take a while to download and install PlatformIO. Please be patient.
+> Building the project, especially after changing the project folder or after an update, may take a while as it downloads installs, and configures PlatformIO. Please be patient.
 
 ### Project Menu
 This menu contains a number of options to configure your project. They are as follows:
 1. `Open Project Directory`: Let's you select the project directory. This should be the root folder of the ESP32Hub repository downloaded as described [above](#Setup).
 2. `Save Project`: Saves the project to a file named `fabricaio.json` inside the project directory.
 3. `Load Project`: Loads a project from a file names `fabricaio.json` inside the project directory, if any.
-4. `Board`: Shows the currently selected board and lets a different or custom board be selected.
+4. `Board`: Shows the currently selected board and lets you select a different or custom board.
 5. `Partition Map`: Allows entering a partition map CSV for the ESP32 device. This can either be the name of [predefined partition map](https://github.com/espressif/arduino-esp32/tree/master/tools/partitions), or the relative path (from the project directory) to a custom partition map CSV.
 6. `Storage System`: Changes the storage system used. Either using the internal flash storage (default) or an SD or MMC card connected through SPI or SDIO.
 7. `Quit`: Closes the app
 
 ### Flash Firmware Menu
-1. `Serial Port`: Allows the selection of a serial port to use for uploading (see the warning below for Windows users)
-2. `Upload Firmware`: Attempts to upload the firmware to the device at the chosen port
-3. `Merge Firmware`: Merges the compiled firmware into a single file. Necessary for uploading from the app. Disable if you want to generate a `firmware.bin` file for OTA updates
->[!TIP]
-> If the device fails to boot after flashing it may be failing to mount the LittleFS storage due to not having a SPIFFS partition in the partition map for the board definition. To resolve this, specify a partition map and build/flash again. A full list of predefined partition maps can be found [here](https://github.com/espressif/arduino-esp32/tree/master/tools/partitions), use one that matches your flash storage size, e.g. for devices with `4MB` of flash storage use `default.csv` or `min_spiffs.csv`, for devices with `8MB` of flash, use `default_8MB.csv`, etc... If the problem persists, try flashing from PlatformIO directly by setting up the [toolchain](https://github.com/FabricaIO/FabricaIO-esp32hub/wiki/Initial-Setup#toolchain) and opening your project folder in Visual Studio Code.
-
+1. `Serial Port`: Allows the selection of a serial port to use for uploading.
+2. `Upload Firmware`: Attempts to upload the firmware to the device at the chosen port (see the tip below for issues after uploading).
+3. `OTA Target`: Sets the details for the OTA target device. This will be the address (either an IP address like `192.168.1.26` or domain name like `fabricaio.local`) and the user name and password for the devices web interface/API.
+4. `Perform OTA Update`: Attempts to upload the built firmware to the OTA target. Note that a device must already have been configured once with a serial upload to work.
 >[!NOTE]
 > If you change the partition map, you must flash over serial. OTA updates cannot update the partition map.
+
+>[!TIP]
+> If the device fails to boot after flashing it may be failing to mount the LittleFS storage due to not having a SPIFFS partition in the partition map for the board definition. To resolve this, specify a partition map and build/flash again. A full list of predefined partition maps can be found [here](https://github.com/espressif/arduino-esp32/tree/master/tools/partitions), use one that matches your flash storage size, e.g. for devices with `4MB` of flash storage use `default.csv` or `min_spiffs.csv`, for devices with `8MB` of flash, use `default_8MB.csv`, etc... If the problem persists, try flashing from PlatformIO directly by setting up the [toolchain](https://github.com/FabricaIO/FabricaIO-esp32hub/wiki/Initial-Setup#toolchain) and opening your project folder in Visual Studio Code.
 
 ### Adding a Device
 The device drawer (accessed from the hamburger menu in the upper left corner) allows you to import devices, and add devices to your project. A device can be imported from any GitHub repository with the appropriate `library.json` file. To import a device, click the button and paste the URL to the GitHub repo (e.g. https://github.com/FabricaIO/actor-GenericOutput).
