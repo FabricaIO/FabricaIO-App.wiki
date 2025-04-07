@@ -34,7 +34,7 @@ This menu contains a number of options to configure your project. They are as fo
 ### Flash Firmware Menu
 1. `Serial Port`: Allows the selection of a serial port to use for uploading.
 2. `Upload Firmware`: Attempts to upload the firmware to the device at the chosen port (see the tip below for issues after uploading).
-3. `OTA Target`: Sets the details for the OTA target device. This will be the address (either an IP address like `192.168.1.26` or domain name like `fabricaio.local`) and the user name and password for the devices web interface/API.
+3. `OTA Target`: Sets the details for the OTA target device. This will be the address (either an IP address like `192.168.1.26` or domain name like `fabricaio.local`) and the user name and password for the device's web interface/API.
 4. `Perform OTA Update`: Attempts to upload the built firmware to the OTA target. Note that a device must already have been configured once with a serial upload to work.
 >[!NOTE]
 > If you change the partition map, you must flash over serial. OTA updates cannot update the partition map.
