@@ -7,7 +7,7 @@ The Fabirca-IO App is designed to help configure your Fabirca-IO project in an e
 ## Setup
 1. Docker is required for this app, follow these instructions to install either the [Docker CLI](https://docs.docker.com/engine/install/) or, for Windows, [Docker Desktop](https://docs.docker.com/desktop/).
 2. Clone or download the [ESP32Hub](https://github.com/FabricaIO/FabricaIO-esp32hub) repository. Make note of the project folder you saved the repository into.
-3. Refer to the app [Readme](https://github.com/FabricaIO/FabricaIO-App/blob/main/README.md) for instructions on installing the app.
+3. Download the appropriate version of the app from our [releases](https://github.com/FabricaIO/FabricaIO-App/releases).
 4. Launch the app and select the project folder from above.
 
 ## Usage
@@ -25,7 +25,7 @@ When first started, the app will show you a blank project canvas with a menu at 
 This menu contains a number of options to configure your project. They are as follows:
 1. `Open Project Directory`: Let's you select the project directory. This should be the root folder of the ESP32Hub repository downloaded as described [above](#Setup).
 2. `Save Project`: Saves the project to a file named `fabricaio.json` inside the project directory.
-3. `Load Project`: Loads a project from a file names `fabricaio.json` inside the project directory, if any.
+3. `Load Project`: Loads a project from a file named `fabricaio.json` inside the project directory, if any.
 4. `Board`: Shows the currently selected board and lets you select a different or custom board.
 5. `Partition Map`: Allows entering a partition map CSV for the ESP32 device. This can either be the name of [predefined partition map](https://github.com/espressif/arduino-esp32/tree/master/tools/partitions), or the relative path (from the project directory) to a custom partition map CSV.
 6. `Storage System`: Changes the storage system used. Either using the internal flash storage (default) or an SD or MMC card connected through SPI or SDIO.
