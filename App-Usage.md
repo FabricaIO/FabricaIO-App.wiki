@@ -8,7 +8,7 @@ The Fabirca-IO App is designed to help configure your Fabirca-IO project in an e
 1. Docker is required for this app, follow these instructions to install either the [Docker CLI](https://docs.docker.com/engine/install/) or, for Windows, [Docker Desktop](https://docs.docker.com/desktop/).
 2. Clone or download the [ESP32Hub](https://github.com/FabricaIO/FabricaIO-esp32hub) repository. Make note of the project folder you saved the repository into.
 3. Download the appropriate version of the app from our [releases](https://github.com/FabricaIO/FabricaIO-App/releases).
-4. Launch the app and select the project folder from above.
+4. Launch the app and select the project folder from step 2 above.
 
 ## Usage
 When first started, the app will show you a blank project canvas with a menu at the top. The functions are, from left to right:
