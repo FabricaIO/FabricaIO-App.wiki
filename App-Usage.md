@@ -6,8 +6,9 @@ The Fabirca-IO App is designed to help configure your Fabirca-IO project in an e
 
 ## Setup
 1. Docker is required for this app, follow these instructions to install either the [Docker CLI](https://docs.docker.com/engine/install/) or, for Windows, [Docker Desktop](https://docs.docker.com/desktop/).
-2. Launch the app and, from the [Project Menu](#project-menu), select an empty folder as the project directory. You may need to create new empty folder.
-3. Setup the project directory from the [Project Menu](#project-menu).
+2. Install app from the [releases](https://github.com/FabricaIO/FabricaIO-App/releases) page.
+3. Launch the app and, from the [Project Menu](#project-menu), select an empty folder as the project directory. You may need to create new empty folder.
+4. Setup the project directory from the [Project Menu](#project-menu).
 
 ## Usage
 When first started, the app will show you a blank project canvas with a menu at the top. The functions are, from left to right:
