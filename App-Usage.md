@@ -43,6 +43,10 @@ This menu contains a number of options to configure your project. They are as fo
 >[!TIP]
 > If the device fails to boot after flashing it may be failing to mount the LittleFS storage due to not having a SPIFFS partition in the partition map for the board definition. To resolve this, specify a partition map and build/flash again. A full list of predefined partition maps can be found [here](https://github.com/espressif/arduino-esp32/tree/master/tools/partitions), use one that matches your flash storage size, e.g. for devices with `4MB` of flash storage, `default.csv` or `min_spiffs.csv` can be used, for devices with `8MB` of flash, use `default_8MB.csv`, etc... If the problem persists, try flashing from PlatformIO directly by setting up the [toolchain](https://github.com/FabricaIO/FabricaIO-esp32hub/wiki/Initial-Setup#toolchain) and opening your project folder in Visual Studio Code.
 
+### Help Menu
+1. `Documentation`: Opens app documentation.
+2. `Check for Updates`: Forces an update check, as described [below](#updates)
+
 ### Adding a Device
 The device drawer (accessed from the hamburger menu in the upper left corner) allows you to import devices, and add devices to your project. A device can be imported from any GitHub repository with the appropriate `library.json` file. To import a device, click the button and paste the URL to the GitHub repo (e.g. https://github.com/FabricaIO/actor-GenericOutput).
 
@@ -51,4 +55,4 @@ You can add devices to your project by clicking the appropriate button on a devi
 When you've configured your project with all the devices and settings, you can save and/or build your project. After saving, you can also share the `fabricaio.json` file from your project folder so others can replicate your project.
 
 ## Updates
-The app will automatically check for updates when it's started, and also automatically download and install updates if they're available. If you want to trigger an update check, simply save any projects you need to save and close then re-launch the app. You can also manually install updates by downloading them from the [releases](https://github.com/FabricaIO/FabricaIO-App/releases) page.
+The app will automatically check for updates when it's started, and also automatically download and install updates if they're available. If you want to trigger an update check manually you can do so from the [help menu](#help-menu). You can also manually install updates by downloading them from the [releases](https://github.com/FabricaIO/FabricaIO-App/releases) page.
