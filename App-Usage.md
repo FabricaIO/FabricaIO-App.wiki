@@ -25,12 +25,13 @@ When first started, the app will show you a blank project canvas with a menu at 
 This menu contains a number of options to configure your project. They are as follows:
 1. `Open Project Directory`: Let's you select the project directory. This should either be an empty folder, or an existing project folder.
 2. `Setup Project Directory`: If used with an empty folder this will setup the folder as a new Fabrica-IO project. If used with a folder that had previously already been setup as a Fabrica-IO project, then this will update it to the latest version. Only an empty folder or an existing Fabrica-IO project should be used with this option, otherwise there could be unpredictable results.
-3. `Save Project`: Saves the project to a file named `fabricaio.json` inside the project directory.
-4. `Load Project`: Loads a project from a file named `fabricaio.json` inside the project directory, if any.
-5. `Board`: Shows the currently selected board and lets you select a different or custom board. Note that a board definition can work for multiple different boards as long as they're similar enough.
-6. `Partition Map`: Allows entering a partition map CSV for the ESP32 device. This can either be the name of [predefined partition map](https://github.com/espressif/arduino-esp32/tree/master/tools/partitions), or the relative path (from the project directory) to a custom partition map CSV.
-6. `Storage System`: Changes the storage system used. Either using the internal flash storage (default) or an SD or MMC card connected through SPI or SDIO.
-7. `Quit`: Closes the app
+3. `Save Project`: Saves the project to a JSON file.
+4. `Save Project As`: Lets you pick a new file to save the project to.
+5. `Load Project`: Loads a project from a JSON file.
+6. `Board`: Shows the currently selected board and lets you select a different or custom board. Note that a board definition can work for multiple different boards as long as they're similar enough.
+7. `Partition Map`: Allows entering a partition map CSV for the ESP32 device. This can either be the name of [predefined partition map](https://github.com/espressif/arduino-esp32/tree/master/tools/partitions), or the relative path (from the project directory) to a custom partition map CSV.
+8. `Storage System`: Changes the storage system used. Either using the internal flash storage (default) or an SD or MMC card connected through SPI or SDIO.
+9. `Quit`: Closes the app
 
 ### Flash Firmware Menu
 1. `Serial Port`: Allows the selection of a serial port to use for uploading.
