@@ -15,8 +15,9 @@ When first started, the app will show you a blank project canvas with a menu at 
 1. `Hamburger Menu` (three horizontal lines): Click this to show or hide the drawer containing devices that can be added to your project.
 2. `Project`: This menu is used to configure the settings for your project (see [below](#project-menu)).
 3. `Flash Firmware`: This menu is used compile and upload (flash) the firmware to a device (see [below](#flash-firmware-menu))
-4. `Current project folder`: This shows the directory of your currently selected project, or blank if none has been selected yet.
-5. `Build Project`: This will write the configuration to the selected project folder and compile the project.
+4. 'Help': This menu contains information about the app and access to updates (see [below[(#help-menu))
+5. `Current project folder`: This shows the directory of your currently selected project, or blank if none has been selected yet.
+6. `Build Project`: This will write the configuration to the selected project folder and compile the project.
 
 > [!NOTE]  
 > Building the project, especially after changing the project folder or after an update, may take a while as it downloads installs, and configures PlatformIO. Please be patient.
