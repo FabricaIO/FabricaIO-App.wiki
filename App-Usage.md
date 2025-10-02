@@ -47,8 +47,8 @@ This menu contains a number of options to configure your project. They are as fo
 
 ### Help Menu
 1. `Documentation`: Opens app documentation.
-2. `Auto Update Enabled/Disabled`: Enables or disables automatic update checking on app start
-3. `Check for Updates`: Forces an update check, as described [below](#updates)
+2. `Auto Update Enabled/Disabled`: Enables or disables automatic update checking on app start.
+3. `Check for Updates`: Forces an update check, as described [below](#updates).
 
 ### Adding a Device
 The device drawer (accessed from the hamburger menu in the upper left corner) allows you to import devices, and add devices to your project. A device can be imported from any GitHub repository with the appropriate `library.json` file. To import a device, click the button and paste the URL to the GitHub repo (e.g. https://github.com/FabricaIO/actor-GenericOutput).
