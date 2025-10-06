@@ -15,12 +15,12 @@ When first started, the app will show you a blank project canvas with a menu at 
 1. `Hamburger Menu` (three horizontal lines): Click this to show or hide the drawer containing devices that can be added to your project.
 2. `Project`: This menu is used to configure the settings for your project (see [below](#project-menu)).
 3. `Flash Firmware`: This menu is used compile and upload (flash) the firmware to a device (see [below](#flash-firmware-menu))
-4. 'Help': This menu contains information about the app and access to updates (see [below[(#help-menu))
+4. `Help`: This menu contains information about the app and access to updates (see [below](#help-menu))
 5. `Current project folder`: This shows the directory of your currently selected project, or blank if none has been selected yet.
 6. `Build Project`: This will write the configuration to the selected project folder and compile the project.
 
 > [!NOTE]  
-> Building the project, especially after changing the project folder or after an update, may take a while as it downloads installs, and configures PlatformIO. Please be patient.
+> Building the project, especially after changing the project folder or after an update, may take a while as it downloads, installs, and configures PlatformIO. Please be patient.
 
 ### Project Menu
 This menu contains a number of options to configure your project. They are as follows:
@@ -58,4 +58,4 @@ You can add devices to your project by clicking the appropriate button on a devi
 When you've configured your project with all the devices and settings, you can save and/or build your project. After saving, you can also share the `fabricaio.json` file from your project folder so others can replicate your project.
 
 ## Updates
-The app will automatically check for updates when it's started, and also automatically download and install updates if they're available. If you want to trigger an update check manually you can do so from the [help menu](#help-menu). You can also manually install updates by downloading them from the [releases](https://github.com/FabricaIO/FabricaIO-App/releases) page.
+The app will automatically check for updates when it's started, if enabled, and automatically download and install updates if they're available. If you want to trigger an update check manually you can do so from the [help menu](#help-menu). You can also manually install updates by downloading them from the [releases](https://github.com/FabricaIO/FabricaIO-App/releases) page.
