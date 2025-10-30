@@ -32,7 +32,14 @@ This menu contains a number of options to configure your project. They are as fo
 6. `Board`: Shows the currently selected board and lets you select a different or custom board. Note that a board definition can work for multiple different boards as long as they're similar enough.
 7. `Partition Map`: Allows entering a partition map CSV for the ESP32 device. This can either be the name of [predefined partition map](https://github.com/espressif/arduino-esp32/tree/master/tools/partitions), or the relative path (from the project directory) to a custom partition map CSV.
 8. `Storage System`: Changes the storage system used. Either using the internal flash storage (default) or an SD or MMC card connected through SPI or SDIO.
-9. `Quit`: Closes the app
+9. `WiFi`: Shows the current WiFi configuration. For more details see [below](#wifi-config).
+10. `Quit`: Closes the app
+
+#### WiFi Config
+The `Auto` config mode, which is default, will have the device hub allow for on-the-fly association with a WiFi network ([see the ESp32Hub documentation for deatials](https://github.com/FabricaIO/FabricaIO-esp32hub/wiki/WiFi-and-Web-Interface#connecting-to-wifi)). In `Manual` mode you can specify a WiFi network and password which the device hub always try to connect to the specified network first, falling back the dynamic behavior if that fails. However, any new network details entered will **not be saved**, and after a reboot the device will again look for the preconfigured WiFi network.
+
+> [!WARNING]
+> While the WiFi network details entered into the builder app are not exported when a project is saved, the WiFi credentials will be written to the [main.src](https://github.com/FabricaIO/FabricaIO-esp32hub/blob/main/src/main-example.bak) file in the project directory in plain-text, so care should be taken not to share the project directory in any way that could expose those credentials.
 
 ### Flash Firmware Menu
 1. `Serial Port`: Allows the selection of a serial port to use for uploading.
