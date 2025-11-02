@@ -63,7 +63,7 @@ The device drawer (accessed from the hamburger menu in the upper left corner) al
 
 You can add devices to your project by clicking the appropriate button on a device in the drawer. This will add a copy of that device to your project canvas. If the device has any configurable parameters, there will be tabs at the top labeled `Constructors` which will allow to select, and configure, a set of parameters for the device. Please refer to the documentation in each device repository, which can be found by clicking the `Details` button, for details on their configurations.
 
-When you've configured your project with all the devices and settings, you can save and/or build your project. After saving, you can also share the `fabricaio.json` file from your project folder so others can replicate your project.
+When you've configured your project with all the devices and settings, you can save and/or build your project. After saving, you can also share the saved `.json` file from your project folder so others can replicate your project.
 
 ## Updates
 The app will automatically check for updates when it's started, if enabled, and automatically download and install updates if they're available. If you want to trigger an update check manually you can do so from the [help menu](#help-menu). You can also manually install updates by downloading them from the [releases](https://github.com/FabricaIO/FabricaIO-App/releases) page.
