@@ -1,6 +1,9 @@
 # Using the Fabrica-IO App
 
 The Fabirca-IO App is designed to help configure your Fabirca-IO project in an easy and convenient way.
+> [!NOTE]
+> This app uses the esptool precompiled binaries for flashing over serial (USB flashing), check system compatibility [here](https://docs.espressif.com/projects/esptool/en/latest/esp32/installation.html#binary-releases). All other functions of the app shouldn't share those limitations. If you need to flash over serial on an incompatible system, [install esptool](https://docs.espressif.com/projects/esptool/en/latest/esp32/installation.html#global-installation) and manually flash the generated firmware, or install [Platform-IO for VS Code](https://github.com/FabricaIO/FabricaIO-esp32hub/wiki/Initial-Setup#toolchain) and open the project folder (after building) and flash from there.
+
 > [!CAUTION]
 > This app is currently in very early development. It is unoptimized, unrefined, and subject to frequent and potentially breaking changes. There is no input validation, so this app should be used with caution.
 
