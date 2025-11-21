@@ -42,22 +42,22 @@ This menu contains a number of options to configure your project. They are as fo
 > If want to change the partition map, you must [flash over serial](#flash-firmware-menu). OTA updates cannot update the partition map.
 
 #### WiFi Config
-The `Auto` config mode, which is default, will have the device hub allow for on-the-fly association with a WiFi network ([see the ESp32Hub documentation for deatials](https://github.com/FabricaIO/FabricaIO-esp32hub/wiki/WiFi-and-Web-Interface#connecting-to-wifi)). In `Manual` mode you can specify a WiFi network and password which the device hub always try to connect to the specified network first, falling back the dynamic behavior if that fails. However, any new network details entered will **not be saved**, and after a reboot the device will again look for the preconfigured WiFi network.
+The `Auto` config mode, which is default, will have the device hub allow for on-the-fly association with a WiFi network ([see the ESp32Hub documentation for deatials](https://github.com/FabricaIO/FabricaIO-esp32hub/wiki/WiFi-and-Web-Interface#connecting-to-wifi)) or dynamically moving between being a WiFi client or access point. In `Client` mode you can specify a WiFi network and password which the device hub always try to connect to the specified network first, falling back the dynamic behavior if that fails. However, any new network details entered will **not be saved**, and after a reboot the device will again look for the preconfigured WiFi network. In `Access Point` mode the device hub will always start the WiFi as an access point, broadcasting its own network for others to connect to.
 
 > [!WARNING]
 > While the WiFi network details entered into the builder app are not exported when a project is saved, the WiFi credentials will be written to the [main.src](https://github.com/FabricaIO/FabricaIO-esp32hub/blob/main/src/main-example.bak) file in the project directory in plain-text when the project is built, so care should be taken not to share the project directory in any way that could expose those credentials.
 
 ### Flash Firmware Menu
 1. `Serial Port`: Allows the selection of a serial port to use for uploading.
-2. `Upload Firmware`: Attempts to upload the firmware to the device at the chosen port (see the tip below for issues after uploading).
+2. `Upload Firmware`: Attempts to upload the firmware to the device at the chosen port (see the notes below for issues with or after uploading).
 3. `OTA Target`: Sets the details for the OTA target device. This will be the address (either an IP address like `192.168.1.26` or domain name like `fabricaio.local`) and the user name and password for the device's web interface/API.
 4. `Perform OTA Update`: Attempts to upload the built firmware to the OTA target. Note that a device must already have been configured once with a serial upload to work.
 
 > [!NOTE]
-> If you have trouble uploading over serial on Linux, you may need to add yourself to the dialout group using this command from the terminal: `useradd -aG dialout $USER`.
+> If you have trouble uploading over serial on Linux, you may need to add yourself to the dialout group using this command from the terminal: `sudo useradd -aG dialout $USER`.
 
 > [!IMPORTANT]
-> For ESP32-S3 and ESP32-C3 based boards a partition map **must** be defined. If the device fails to boot after flashing it may be failing to mount the LittleFS storage due to not having a SPIFFS partition in the partition map for the board definition. To resolve this, specify a partition map and build/flash again. A full list of predefined partition maps can be found [here](https://github.com/espressif/arduino-esp32/tree/master/tools/partitions), use one that matches your flash storage size, e.g. for devices with `4MB` of flash storage, `default.csv` or `min_spiffs.csv` can be used, for devices with `8MB` of flash, use `default_8MB.csv`, etc... If the problem persists, try flashing from PlatformIO directly by setting up the [toolchain](https://github.com/FabricaIO/FabricaIO-esp32hub/wiki/Initial-Setup#toolchain) and opening your project folder in Visual Studio Code.
+> For ESP32-S3 and ESP32-C3 based boards a partition map **must** be defined. If the device fails to boot after flashing it may be failing to mount the LittleFS storage due to not having a SPIFFS partition in the partition map for the board definition. To resolve this, specify a partition map and build/flash again. A full list of predefined partition maps can be found [here](https://github.com/espressif/arduino-esp32/tree/master/tools/partitions), use one that matches your flash storage size, e.g. for devices with `4MB` of flash storage (the most common), `default.csv` or `min_spiffs.csv` can be used, for devices with `8MB` of flash, use `default_8MB.csv`, etc... If the problem persists, try flashing from PlatformIO directly by setting up the [toolchain](https://github.com/FabricaIO/FabricaIO-esp32hub/wiki/Initial-Setup#toolchain) and opening your project folder in Visual Studio Code.
 
 ### Help Menu
 1. `Documentation`: Opens app documentation.
