@@ -58,7 +58,7 @@ The `Auto` config mode, which is default, will have the device hub allow for on-
 5. `Perform OTA Update`: Attempts to upload the built firmware to the OTA target. Note that a device must already have been configured once with a serial upload to work.
 
 > [!NOTE]
-> If you have trouble uploading over serial on Linux, you may need to add yourself to the dialout group using this command from the terminal: `sudo useradd -aG dialout $USER`. You will need to log out/log back in or restart the computer to apply this fix.
+> If you have trouble uploading over serial on Linux, you may need to add yourself to the dialout group using this command from the terminal: `sudo usermod -aG dialout $USER`. You will need to log out/log back in or restart the computer to apply this fix.
 
 > [!NOTE]
 > The serial monitor on Windows can be a bit flakey, so for best results reset the ESP device (or plug it in) just before opening the serial monitor. If you reset the device while the serial monitor is open, you may need to close and then reopen it.
